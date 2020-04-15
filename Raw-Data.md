@@ -1,1 +1,0 @@
-Raw RNA-seq data in fastq.gz format can be downloaded from the European Nucleotide Archive (ENA) using `wget`.
